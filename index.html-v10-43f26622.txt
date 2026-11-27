@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ramez Sobhy | Commercial & Market Analyst</title>
+<meta name="description" content="Ramez Sobhy, Business Administration senior at Ain Shams University. Commercial and market analysis, sales, Excel, Power BI, SQL.">
+<style>
+:root{--bg:#0a0f1a;--bg2:#0f1626;--card:#131c2e;--tx:#e7ecf5;--mut:#8b9ab3;--ac:#d4a24c;--ac2:#3b82f6;--bd:#223049}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;overflow-x:hidden}
+a{color:var(--ac);text-decoration:none}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(59,130,246,.16),transparent 65%);transform:translate(-50%,-50%);left:50%;top:30%}
+#bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--ac),var(--ac2));width:0;z-index:30}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;background:rgba(10,15,26,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+nav b{letter-spacing:1px}nav b span{color:var(--ac)}nav .l{display:flex;gap:22px}nav .l a{color:var(--mut);font-size:.9rem}nav .l a:hover,nav .l a.on{color:var(--ac)}
+section{position:relative;z-index:1;padding:90px 6vw;max-width:1080px;margin:auto}
+h2{font-size:1.9rem;margin:0 0 30px}h2:before{content:"// ";color:var(--ac)}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero small{color:var(--ac);letter-spacing:3px;font-size:.8rem}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;margin:10px 0}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--ac),#f0cf8a);-webkit-background-clip:text;color:transparent}
+.type{font-size:clamp(1.1rem,3vw,1.5rem);color:var(--mut);min-height:2em}.type:after{content:"|";color:var(--ac);animation:b 1s infinite}@keyframes b{50%{opacity:0}}
+.hero p{color:var(--mut);max-width:520px}
+.btn{display:inline-block;margin:18px 10px 0 0;padding:11px 22px;border-radius:8px;border:1px solid var(--ac);color:var(--ac);font-size:1rem;transition:.2s}
+.btn.f{background:var(--ac);color:#111;font-weight:600}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,162,76,.25)}
+.ph{position:relative;width:min(340px,80vw);aspect-ratio:4/5;justify-self:center;perspective:900px}
+.ph .in{position:absolute;inset:0;border-radius:22px;overflow:hidden;border:2px solid var(--ac);background:linear-gradient(145deg,#16223a,#0c1322);transition:transform .15s;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 8px rgba(212,162,76,.07)}
+.ph img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
+.ph .fb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;font-weight:800;color:var(--ac);letter-spacing:4px}
+.ph:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:2px solid var(--ac2);border-radius:22px;opacity:.5;z-index:-1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.stat b{font-size:2.2rem;color:var(--ac);display:block}.stat span{color:var(--mut);font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{border:1px solid var(--bd);background:var(--card);color:var(--mut);padding:6px 16px;border-radius:20px;cursor:pointer;font-size:.85rem}
+.chip.on{background:var(--ac);color:#111;border-color:var(--ac)}
+.tl{border-left:2px solid var(--bd);margin-left:6px}
+.item{position:relative;margin:0 0 14px 24px;cursor:pointer}
+.item:before{content:"";position:absolute;left:-32px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px rgba(212,162,76,.18)}
+.item h3{margin:0;font-size:1.05rem;padding-right:24px}.item .m{color:var(--mut);font-size:.85rem}
+.item .d{max-height:0;overflow:hidden;transition:max-height .35s;color:var(--mut);font-size:.92rem}.item.open .d{max-height:240px;margin-top:8px}
+.item:after{content:"+";position:absolute;right:16px;top:14px;color:var(--ac);font-size:1.3rem}.item.open:after{content:"–"}
+.skills{display:grid;gap:14px}.sk label{display:flex;justify-content:space-between;font-size:.92rem}
+.sk i{display:block;height:8px;border-radius:8px;background:var(--bd);margin-top:6px;overflow:hidden}.sk i b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac2),var(--ac));border-radius:8px;transition:width 1.2s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tag{display:inline-block;background:rgba(59,130,246,.12);color:#9cc0ff;border-radius:6px;padding:2px 10px;font-size:.78rem;margin:8px 6px 0 0}
+.rv{opacity:0;transform:translateY(28px);transition:.7s}.rv.in{opacity:1;transform:none}
+footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:40px 6vw;border-top:1px solid var(--bd);font-size:.85rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.ph{order:-1}nav .l{display:none}}
+
+.ph{width:min(400px,80vw);aspect-ratio:5/6;perspective:900px}
+.ph .in{border:0;background:none;box-shadow:none;border-radius:0;overflow:visible;-webkit-mask-image:linear-gradient(#000 80%,transparent 100%);mask-image:linear-gradient(#000 80%,transparent 100%)}
+.ph img{object-fit:contain;object-position:bottom;filter:drop-shadow(0 20px 30px rgba(0,0,0,.55));animation:flt 5s ease-in-out infinite}
+.ph:before{display:none}
+.orb{position:absolute;left:50%;top:48%;width:92%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(212,162,76,.38),rgba(59,130,246,.22) 55%,transparent 70%);filter:blur(8px);z-index:0;transition:transform .2s}
+.ring{position:absolute;left:50%;top:48%;border-radius:50%;border:1.5px dashed rgba(212,162,76,.5);transform:translate(-50%,-50%);z-index:0;animation:spin 30s linear infinite}
+.r1{width:84%;aspect-ratio:1}.r2{width:100%;aspect-ratio:1;border-color:rgba(96,165,250,.35);animation-duration:45s;animation-direction:reverse}
+.htag{position:absolute;z-index:2;padding:6px 14px;border-radius:99px;background:rgba(12,19,34,.85);border:1px solid var(--ac);color:var(--ac);font-size:.8rem;font-weight:600;backdrop-filter:blur(6px);transition:transform .2s;animation:flt 4s ease-in-out infinite}
+.c1{left:-2%;top:22%}.c2{right:-4%;top:40%;animation-delay:-1.3s}.c3{left:2%;bottom:20%;animation-delay:-2.6s}
+.ph .in{z-index:1}
+@keyframes flt{50%{transform:translateY(-9px)}}@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+.abar{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.abtn{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:9px 18px;border-radius:99px;cursor:pointer;font-size:.88rem;transition:.2s;font-family:inherit}
+.abtn:hover{border-color:var(--ac);color:var(--ac);transform:translateY(-2px)}
+.abtn.soon{border-style:dashed;color:var(--mut)}
+.ovl{position:fixed;inset:0;z-index:50;background:rgba(6,9,16,.82);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}
+.ovl.open{display:flex}
+.panel{background:var(--bg2);border:1px solid var(--bd);border-radius:18px;max-width:780px;width:100%;max-height:85vh;overflow-y:auto;padding:34px;position:relative;animation:pop .3s}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.panel h2{margin-bottom:20px;padding-right:44px}
+.x{position:absolute;top:14px;right:14px;background:none;border:1px solid var(--bd);border-radius:50%;width:36px;height:36px;color:var(--mut);font-size:1rem;cursor:pointer}
+.x:hover{color:var(--ac);border-color:var(--ac)}
+.pitem{border-left:2px solid var(--bd);padding:0 0 20px 20px;position:relative;margin-left:6px}
+.pitem:before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px rgba(212,162,76,.18)}
+.pitem h3{margin:0;font-size:1.05rem}.pitem .pm{color:var(--ac);font-size:.85rem}.pitem ul{margin:8px 0 0;padding-left:18px;color:var(--mut);font-size:.92rem}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+.clist .card{padding:12px 16px;font-size:.9rem}.clist .card span{display:block;color:var(--mut);font-size:.8rem;margin-top:2px}
+.psoon{text-align:center;padding:26px 10px;color:var(--mut)}
+.psoon .big{font-size:2.6rem;display:inline-block;animation:flt 3s ease-in-out infinite}
+.psoon h3{color:var(--tx);margin:14px 0 6px;font-size:1.3rem}
+@media(max-width:760px){.abar{justify-content:center}.panel{padding:26px 20px}}
+
+#pc{position:fixed;inset:0;z-index:0;pointer-events:none}
+.mq{position:relative;z-index:1;overflow:hidden;border-block:1px solid var(--bd);background:rgba(19,28,46,.6);padding:12px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq div{display:flex;gap:12px;width:max-content;animation:mq 38s linear infinite}.mq:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sc{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:6px 15px;border-radius:99px;font-size:.84rem;white-space:nowrap;transition:.25s;cursor:default}
+.sc:hover{border-color:var(--ac);color:var(--ac);transform:translateY(-3px) scale(1.06);box-shadow:0 8px 20px rgba(212,162,76,.2)}
+.sc:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ac)}
+.sc.b:before{background:var(--ac2)}
+.cg{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0 24px}
+.cg .sc{opacity:0;transform:scale(.6);transition:opacity .4s,transform .4s cubic-bezier(.3,1.6,.5,1),border-color .25s,color .25s,box-shadow .25s}
+.cg.in .sc{opacity:1;transform:none}.cg.in .sc:hover{transform:translateY(-3px) scale(1.06)}
+.cgt{color:var(--mut);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;margin-top:22px}
+.card{position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;inset:0;background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(212,162,76,.14),transparent 60%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover:after{opacity:1}
+.item:after{z-index:2}
+.btn,.abtn{position:relative;overflow:hidden}
+.rp{position:absolute;border-radius:50%;background:rgba(255,255,255,.35);transform:scale(0);animation:rp .6s ease-out;pointer-events:none}@keyframes rp{to{transform:scale(3);opacity:0}}
+h2{background:linear-gradient(90deg,var(--tx) 60%,var(--ac));-webkit-background-clip:text;background-clip:text}
+nav .l a{position:relative}nav .l a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--ac);transition:width .25s}nav .l a:hover:after,nav .l a.on:after{width:100%}
+.htag.c4{right:6%;top:8%;animation-delay:-.7s}.htag.c5{right:-2%;bottom:14%;animation-delay:-2s}.htag.c6{left:-4%;top:50%;animation-delay:-3.2s}
+@media(max-width:760px){.htag{font-size:.7rem;padding:4px 10px}.c1{left:0}.c2,.c5{right:0}.c6{left:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+.mono{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:6rem;font-weight:800;letter-spacing:6px;background:linear-gradient(135deg,var(--ac),#f0cf8a);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 10px 30px rgba(212,162,76,.35))}.ph{aspect-ratio:1}.ph .in{-webkit-mask-image:none;mask-image:none}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),#3b82f6);z-index:99}
+.lang{position:fixed;right:14px;bottom:14px;z-index:99;border:1px solid var(--ac);background:rgba(12,19,34,.9);color:var(--ac);padding:8px 14px;border-radius:99px;font-weight:700;cursor:pointer}
+.xp{position:fixed;left:14px;bottom:14px;z-index:99;background:rgba(12,19,34,.9);border:1px solid var(--ac);border-radius:99px;padding:6px 14px;font-size:.75rem;color:var(--ac)}
+.xp i{display:block;height:4px;margin-top:4px;border-radius:9px;background:var(--ac);width:0;transition:width .3s}
+.mono{animation:flt 4s ease-in-out infinite}
+body.ar{direction:rtl}
+</style><style>
+.ph .in{-webkit-mask-image:none!important;mask-image:none!important}
+.mono{display:none}
+.dash{position:absolute;inset:6% 4%;border-radius:18px;background:linear-gradient(150deg,#0f1b33,#0a1224);border:1px solid rgba(212,162,76,.55);box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 40px rgba(212,162,76,.15);padding:12px;display:flex;flex-direction:column;gap:8px;animation:flt 5s ease-in-out infinite;font-family:inherit}
+.dh{display:flex;align-items:center;gap:5px}.dh i{width:8px;height:8px;border-radius:50%;background:#d4a24c;opacity:.7}.dh b{margin-left:auto;font-size:.7rem;color:#cbd5e1;font-weight:600}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.kp div{background:rgba(255,255,255,.05);border-radius:8px;padding:6px;text-align:left}.kp small{display:block;font-size:.58rem;color:#94a3b8}.kp b{font-size:.95rem;color:#f0cf8a}
+.dash canvas#dc{width:100%;flex:1;min-height:0}
+.db{display:flex;gap:8px;align-items:flex-end;height:78px}.db canvas{width:78px;height:78px;flex:none}
+.bars{flex:1;display:flex;align-items:flex-end;gap:5px;height:100%}.bars span{flex:1;background:linear-gradient(#f0cf8a,#3b82f6);border-radius:3px 3px 0 0;transition:height .9s cubic-bezier(.3,1.4,.5,1)}
+</style><style>.mb{display:inline-flex;align-items:flex-end;gap:2px;height:11px;margin-left:7px;vertical-align:middle;pointer-events:none}.mb i{width:3px;height:100%;background:currentColor;opacity:.8;border-radius:1px;transform-origin:bottom;animation:mbk 1.2s ease-in-out infinite}.mb i:nth-child(2){animation-delay:-.4s}.mb i:nth-child(3){animation-delay:-.8s}.mb i:nth-child(4){animation-delay:-.2s}@keyframes mbk{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.mb i{animation:none}}</style></head><body>
+<canvas id="pc"></canvas>
+<div id="bar"></div><div id="glow"></div>
+<div class="prog" id="prog"></div><button class="lang" id="lang">عربي</button><div class="xp" id="xp">LVL 1<i id="xpb"></i></div><nav><b>RAMEZ<span>.</span>SOBHY</b><div class="l"><a href="#about">About</a><a href="#exp">Experience</a><a href="#learn">Learning</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<section class="hero" id="top">
+<div>
+<small>COMMERCIAL & MARKET ANALYST</small>
+<h1>Hi, I'm <em>Ramez Sobhy</em></h1>
+<div class="type" id="type"></div>
+<p>Business Administration senior at Ain Shams University. I turn sales experience and data into clear commercial insights.</p>
+<a class="btn f" href="Ramez-Sobhy-CV.pdf" download>Download CV</a><a class="btn" href="#contact">Get in touch</a>
+
+<div class="abar">
+<button class="abtn" data-p="exp">Experience</button>
+<button class="abtn" data-p="intern">Internships</button>
+<button class="abtn" data-p="schol">Scholarships</button>
+<button class="abtn" data-p="skills">Skills</button>
+<button class="abtn" data-p="courses">Courses</button>
+<button class="abtn soon" data-p="proj">Projects · soon</button>
+<button class="abtn" data-p="contact">Contact</button>
+</div>
+</div>
+<div class="ph" id="ph"><div class="orb" id="orb"></div><div class="ring r1"></div><div class="ring r2"></div><div class="in" id="phin"><div class="dash"><div class="dh"><i></i><i></i><i></i><b>Sales Dashboard</b></div>
+<div class="kp"><div><small>Revenue</small><b data-k="1240" data-p="$" data-s="K">0</b></div><div><small>Growth</small><b data-k="18" data-p="+" data-s="%">0</b></div><div><small>Margin</small><b data-k="32" data-p="" data-s="%">0</b></div></div>
+<canvas id="dc" width="360" height="150"></canvas>
+<div class="db"><canvas id="dd" width="90" height="90"></canvas><div class="bars" id="bars"></div></div></div></div><div class="htag c1">Sales</div><div class="htag c2">Marketing</div><div class="htag c3">Finance</div><div class="htag c4">Excel</div><div class="htag c5">Power BI</div><div class="htag c6">SQL</div></div>
+</section>
+<div class="mq"><div id="mq"></div></div>
+
+<section id="about"><h2>About</h2>
+<div class="rv"><p style="color:var(--mut);max-width:720px">I am a 4th-year student at the Faculty of Commerce and Business Administration, Ain Shams University. I have worked in sales, marketing and accounting, and trained at CIB, Banque Misr, EG Bank and the Agricultural Bank of Egypt. I use Excel, Power BI and SQL to turn numbers into decisions, and I am looking for an internship or entry-level role in commercial or market analysis.</p></div>
+<div class="stats rv">
+<div class="card stat"><b data-n="6">0</b><span>jobs held</span></div>
+<div class="card stat"><b data-n="4">0</b><span>bank internships</span></div>
+<div class="card stat"><b data-n="4">0</b><span>global scholarships</span></div>
+<div class="card stat"><b data-n="14">0</b><span>courses</span></div>
+</div></section>
+
+<section id="exp"><h2>Experience</h2>
+<div class="chips" id="chips"><span class="chip on" data-f="all">All</span><span class="chip" data-f="sales">Sales</span><span class="chip" data-f="mkt">Marketing</span><span class="chip" data-f="fin">Finance</span></div>
+<div class="tl" id="tl"></div></section>
+
+<section id="learn"><h2>Internships & Scholarships</h2><div class="grid" id="learnGrid"></div></section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="grid" id="sk"></div>
+<div id="cgs"></div>
+</section>
+
+<section id="contact"><h2>Contact</h2>
+<p style="color:var(--mut)">Open to internships and entry-level roles in Cairo.</p>
+<a class="btn f" href="Ramez-Sobhy-CV.pdf" download>Download CV</a>
+<a class="btn" href="mailto:ramezsobhy21@gmail.com">ramezsobhy21@gmail.com</a>
+<a class="btn" href="https://wa.me/201224929848" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="https://www.linkedin.com/in/ramez-sobhy" target="_blank" rel="noopener" id="li">LinkedIn</a></section>
+<div class="ovl" id="ovl"><div class="panel"><button class="x" id="x" aria-label="Close">&#10005;</button><div id="pbody"></div></div></div>
+<footer>© 2026 Ramez Sobhy · Cairo, Egypt</footer>
+
+<script>
+const E=[
+["Marketing & Sales Specialist","Neural Academy","Mar 2026 - Present","sales mkt","Part of a national technology and digital transformation program focused on data literacy and digital skills in business."],
+["Quality Analyst","Real Soft House","May 2026 - Aug 2026","fin","Prepared and analyzed balance sheets, income statements and cash flow. Managed accounts payable and receivable."],
+["Sales Executive","Cartona","Sep 2025 - Mar 2026","sales","Managed product placement and customer negotiations. Closed deals and solved client problems."],
+["Sales Representative","Oscar EG","Sep 2024 - Dec 2024","sales","Handled customer inquiries and product recommendations. Contributed to monthly sales targets with negotiation and closing."],
+["Marketing & Social Media","City First Restaurant","Sep 2024 - Dec 2024","mkt","Created and analyzed social content, produced video and visuals, tracked engagement to improve reach."],
+["Tele Sales Representative","Xclusives Card","Jun 2024 - Jul 2024","sales","Outbound calls, identifying customer needs and building relationships."],
+["Accountant","Mohamed Kassem Office","Nov 2023 - Mar 2024","fin","Financial statements, accounts payable and receivable."]];
+const L=[
+["Analysis Internship","Agricultural Bank of Egypt","Aug - Sep 2026","Banking operations, financial statements, credit processes and risk assessment."],
+["Banque Misr Internship","EBSM Program","Oct - Nov 2025","Retail banking operations and data use in banking."],
+["EG Bank Internship","Mint Program","Sep - Oct 2025","Risk management and financial inclusion."],
+["CIB Summer Internship","Phase 1 & 2","Jul - Sep 2024","Data literacy, fintech, data analysis, cyber security."],
+["Aspire Leadership Program","Harvard University","Apr - Jul 2026","Communication, strategic thinking, problem-solving."],
+["McKinsey Learning Program","Scholarship","Apr - Jul 2026","Problem-solving frameworks and business strategy."],
+["Data Analytics Track","Google / DataCamp","Apr - Jul 2026","Excel, data visualization, business analytics."],
+["MCIT Scholarship","Ministry of Communications, Egypt","Apr - Jul 2026","Data literacy and digital transformation."]];
+const S=[["Excel",90],["Power BI",80],["SQL",70],["Sales & Negotiation",90],["Financial Analysis",80],["Marketing Analytics",75]];
+const tl=document.getElementById('tl');
+tl.innerHTML=E.map(e=>`<div class="item card" data-t="${e[3]}"><h3>${e[0]} · ${e[1]}</h3><div class="m">${e[2]}</div><div class="d">${e[4]}</div></div>`).join('');
+tl.onclick=e=>{const i=e.target.closest('.item');if(i)i.classList.toggle('open')};
+document.getElementById('chips').onclick=e=>{const c=e.target.closest('.chip');if(!c)return;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=c.dataset.f;document.querySelectorAll('.item').forEach(i=>i.style.display=(f=='all'||i.dataset.t.includes(f))?'':'none')};
+document.getElementById('learnGrid').innerHTML=L.map(l=>`<div class="card rv"><h3 style="margin:0">${l[0]}</h3><div style="color:var(--ac);font-size:.9rem">${l[1]}</div><div class="m" style="color:var(--mut);font-size:.8rem">${l[2]}</div><p style="color:var(--mut);font-size:.9rem;margin:8px 0 0">${l[3]}</p></div>`).join('');
+document.getElementById('sk').innerHTML=S.map(s=>`<div class="card rv" style="text-align:center;font-weight:600">${s[0]}</div>`).join('');
+const words=["Sales and market analysis","Excel · Power BI · SQL","Turning data into decisions"];let w=0,c=0,d=0;const t=document.getElementById('type');
+(function tick(){const s=words[w];c+=d?-1:1;t.textContent=s.slice(0,c);let n=d?35:70;if(!d&&c==s.length){d=1;n=1400}else if(d&&c==0){d=0;w=(w+1)%words.length;n=300}setTimeout(tick,n)})();
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');x.target.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n;let k=0;const iv=setInterval(()=>{b.textContent=++k;if(k>=n)clearInterval(iv)},900/n)});io.unobserve(x.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+const g=document.getElementById('glow');addEventListener('mousemove',e=>{g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'});
+const ph=document.getElementById('ph'),pi=document.getElementById('phin');
+const orb=document.getElementById('orb'),chips=[...document.querySelectorAll('.htag')];
+ph.onmousemove=e=>{const r=ph.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;pi.style.transform=`rotateY(${x*12}deg) rotateX(${-y*12}deg)`;orb.style.transform=`translate(calc(-50% + ${-x*40}px),calc(-50% + ${-y*40}px))`;chips.forEach((c,k)=>c.style.transform=`translate(${x*(30+k*14)}px,${y*(30+k*14)}px)`)};ph.onmouseleave=()=>{pi.style.transform='';orb.style.transform='translate(-50%,-50%)';chips.forEach(c=>c.style.transform='')};
+
+const ED=[
+["Marketing & Sales Specialist","Neural Academy","Mar 2026 - Present",["Part of a national technology and digital transformation program focused on data literacy and digital skills.","Applying modern technology and data in business environments."]],
+["Quality Analyst","Real Soft House","May 2026 - Aug 2026",["Prepared and analyzed balance sheets, income statements and cash flow.","Managed accounts payable and receivable with accurate financial tracking."]],
+["Sales Executive","Cartona","Sep 2025 - Mar 2026",["Managed product placement and customer negotiations.","Handled deal closing and problem-solving with clients."]],
+["Sales Representative","Oscar EG","Sep 2024 - Dec 2024",["Handled customer inquiries and provided product recommendations.","Contributed to monthly sales targets with negotiation and closing techniques."]],
+["Marketing & Social Media","City First Restaurant","Sep 2024 - Dec 2024",["Created and analyzed social media content performance.","Developed video and visual content for campaigns.","Monitored engagement metrics to improve reach and visibility."]],
+["Tele Sales Representative","Xclusives Card","Jun 2024 - Jul 2024",["Conducted outbound calls and identified customer needs.","Built strong customer relationships through effective communication."]],
+["Accountant","Mohamed Kassem Office","Nov 2023 - Mar 2024",["Prepared and analyzed balance sheets, income statements and cash flow.","Managed accounts payable and receivable with accurate tracking."]]];
+const INT=[
+["Analysis Internship","Agricultural Bank of Egypt (ABE)","Aug - Sep 2026",["Practical exposure to banking operations and financial analysis.","Reviewed financial data and financial statements.","Banking products, credit processes and financial risk assessment.","How financial analysis supports lending and banking decisions."]],
+["Banque Misr Internship","EBSM Program","Oct - Nov 2025",["Retail banking operations and financial transaction handling.","Exposure to data usage in banking processes."]],
+["EG Bank Internship","Mint Program","Sep - Oct 2025",["Introduction to risk management in banking.","Financial inclusion strategies and operations exposure."]],
+["CIB Summer Internship","Phase 1 & 2","Jul - Sep 2024",["Data literacy, financial technology and data analysis.","Cyber security fundamentals."]]];
+const SCH=[
+["Aspire Leadership Program","Harvard University","Apr - Jul 2026",["Communication, strategic thinking and problem-solving.","Collaborative learning and case-based activities."]],
+["McKinsey Learning Program","Scholarship","Apr - Jul 2026",["Problem-solving frameworks and analytical thinking.","Business strategy fundamentals used in consulting environments."]],
+["Data Analytics Track","Google / DataCamp (Scholarship)","Apr - Jul 2026",["Data analysis fundamentals: Excel and data visualization.","Introductory analytics for business decision-making."]],
+["MCIT Scholarship","Ministry of Communications, Egypt","Apr - Jul 2026",["National technology and digital transformation program.","Data literacy and digital skills for business."]]];
+const CR=[
+["Financial Modeling & Valuation Analyst (FMVA)","CFI - self study"],["Corporate Finance Fundamentals","CFI"],["Data Literacy - Essentials & Practice","SAS"],["Digital Transformation & Data Literacy","SAS"],["Data Analytics Track","Google / DataCamp"],["Financial Inclusion","Central Bank of Egypt & EBI"],["Fundamentals of Finance","HP LIFE"],["Cash Flow Management","HP LIFE"],["Social Media Marketing","HP LIFE"],["Introduction to Digital Business","HP LIFE"],["Inventory Management","HP LIFE"],["Introduction to SEO","UNICEF"],["Data Analysis Intro","365 Data Science"],["PFA","Ain Shams University"]];
+const PS=["Positive attitude","Strong decision maker","Communication","Persistence","Flexibility","Goal-focused"];
+const li=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const pit=a=>a.map(e=>'<div class="pitem"><h3>'+e[0]+' &middot; '+e[1]+'</h3><div class="pm">'+e[2]+'</div>'+li(e[3])+'</div>').join('');
+const P={
+exp:{t:"Experience",h:()=>pit(ED)},
+intern:{t:"Internships",h:()=>pit(INT)},
+schol:{t:"Scholarships & Programs",h:()=>pit(SCH)},
+skills:{t:"Skills",h:()=>'<div class="clist">'+S.map(x=>'<div class="card"><b style="color:var(--ac)">'+x[0]+'</b></div>').join('')+'</div><h3 style="margin:22px 0 10px;font-size:1rem;color:var(--mut)">Tools & personal</h3><div>'+["Meta Business","SEMrush","Google Analytics","Premiere Pro","CapCut","Negotiation"].concat(PS).map(x=>'<span class="tag">'+x+'</span>').join('')+'</div>'},
+courses:{t:"Courses & Certificates",h:()=>'<div class="clist">'+CR.map(c=>'<div class="card">'+c[0]+'<span>'+c[1]+'</span></div>').join('')+'</div>'},
+proj:{t:"Projects",h:()=>'<div class="psoon"><span class="big">&#128736;</span><h3>Coming soon</h3><p>Selected work in market analysis, Power BI dashboards and financial models is on the way.<br>Until then, the CV has the full picture.</p><a class="btn f" href="Ramez-Sobhy-CV.pdf" download>Download CV</a></div>'},
+contact:{t:"Contact",h:()=>'<p style="color:var(--mut)">Open to internships and entry-level roles in Cairo.</p><a class="btn f" href="Ramez-Sobhy-CV.pdf" download>Download CV</a><a class="btn" href="mailto:ramezsobhy21@gmail.com">ramezsobhy21@gmail.com</a><a class="btn" href="https://wa.me/201224929848" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/ramez-sobhy" target="_blank" rel="noopener">LinkedIn</a>'}
+};
+const ovl=document.getElementById('ovl'),pbody=document.getElementById('pbody');
+function openP(k){const p=P[k];if(!p)return;pbody.innerHTML='<h2>'+p.t+'</h2>'+p.h();ovl.classList.add('open');document.body.style.overflow='hidden'}
+function closeP(){ovl.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('.abtn').forEach(b=>b.onclick=()=>openP(b.dataset.p));
+document.getElementById('x').onclick=closeP;
+ovl.onclick=e=>{if(e.target===ovl)closeP()};
+addEventListener('keydown',e=>{if(e.key==='Escape')closeP()});
+if(location.hash.indexOf('#open-')===0)openP(location.hash.slice(6));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+
+const CH=[["Analysis",["Excel","Power BI","SQL","Pivot Tables","Dashboards","Data Visualization","Financial Modeling","Valuation","Market Research","Business Analytics","Data Literacy"]],["Commercial",["Sales","Negotiation","Deal Closing","Tele Sales","Customer Relations","Product Placement","Marketing","Social Media","SEO","Meta Business","SEMrush","Google Analytics"]],["Finance & Banking",["Financial Statements","Cash Flow","Accounts Payable","Accounts Receivable","Credit Processes","Risk Assessment","Retail Banking","Fintech","Financial Inclusion"]],["Creative & Personal",["Premiere Pro","CapCut","Video Editing","Communication","Persistence","Decision Making","Flexibility","Goal-focused","Leadership"]]];
+document.getElementById('cgs').innerHTML=CH.map(g=>'<div class="cgt">'+g[0]+'</div><div class="cg">'+g[1].map((x,i)=>'<span class="sc'+(i%3==0?' b':'')+'" style="transition-delay:'+i*45+'ms,'+i*45+'ms,0s,0s,0s">'+x+'</span>').join('')+'</div>').join('');
+const all=CH.flatMap(g=>g[1]),mqh=all.concat(all).map((x,i)=>'<span class="sc'+(i%2?' b':'')+'">'+x+'</span>').join('');document.getElementById('mq').innerHTML=mqh;
+document.querySelectorAll('.cg').forEach(x=>io.observe(x));
+document.addEventListener('mousemove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}});
+document.addEventListener('click',e=>{const b=e.target.closest('.btn,.abtn');if(!b)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height),p=document.createElement('span');p.className='rp';p.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';b.appendChild(p);setTimeout(()=>p.remove(),600)});
+const secs=[...document.querySelectorAll('section[id]')],nl=[...document.querySelectorAll('nav .l a')];
+addEventListener('scroll',()=>{let cur='';secs.forEach(x=>{if(x.getBoundingClientRect().top<innerHeight*.4)cur=x.id});nl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+cur))});
+const cv=document.getElementById('pc'),cx=cv.getContext('2d');let PW,PH,pts=[];const mp={x:-999,y:-999};
+function rs(){PW=cv.width=innerWidth;PH=cv.height=innerHeight;pts=Array.from({length:Math.min(70,Math.round(PW*PH/18000))},()=>({x:Math.random()*PW,y:Math.random()*PH,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
+rs();addEventListener('resize',rs);addEventListener('mousemove',e=>{mp.x=e.clientX;mp.y=e.clientY});addEventListener('touchmove',e=>{mp.x=e.touches[0].clientX;mp.y=e.touches[0].clientY},{passive:true});
+(function an(){cx.clearRect(0,0,PW,PH);pts.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>PW)p.vx*=-1;if(p.y<0||p.y>PH)p.vy*=-1;cx.fillStyle='rgba(212,162,76,.6)';cx.beginPath();cx.arc(p.x,p.y,1.6,0,6.3);cx.fill();for(let j=i+1;j<pts.length;j++){const q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){cx.strokeStyle='rgba(96,165,250,'+(.18*(1-d/120))+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}const m=Math.hypot(p.x-mp.x,p.y-mp.y);if(m<150){cx.strokeStyle='rgba(212,162,76,'+(.4*(1-m/150))+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mp.x,mp.y);cx.stroke()}});requestAnimationFrame(an)})();
+</script><script>
+(function(){const pr=document.getElementById('prog'),xp=document.getElementById('xp'),xb=document.getElementById('xpb');
+function u(){const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);pr.style.width=p*100+'%';xb.style.width=p*100+'%';xp.firstChild.nodeValue='LVL '+(1+Math.floor(p*9))+' ';}
+addEventListener('scroll',u,{passive:true});u();
+const T={"About":"نبذة","Experience":"الخبرات","Learning":"التعلم","Skills":"المهارات","Contact":"التواصل","Internships":"التدريب","Scholarships":"المنح","Courses":"الكورسات","Download CV":"تحميل السيرة الذاتية","Get in touch":"تواصل معي","COMMERCIAL & MARKET ANALYST":"محلل تجاري وسوقي","Projects · soon":"المشاريع · قريبا","jobs held":"وظائف","bank internships":"تدريب بنكي","global scholarships":"منح عالمية","courses":"كورسات"};
+const P="Business Administration senior at Ain Shams University. I turn sales experience and data into clear commercial insights.";
+const PA="طالب في السنة الأخيرة بإدارة الأعمال جامعة عين شمس. بحول خبرة المبيعات والبيانات لرؤى تجارية واضحة.";
+const nodes=[];document.querySelectorAll('nav a,.abtn,.btn,small,.stat span,h2').forEach(e=>{const t=e.textContent.trim();if(T[t])nodes.push([e,t])});
+const hp=document.querySelector('.hero p');let ar=false;
+document.getElementById('lang').onclick=function(){ar=!ar;document.body.classList.toggle('ar',ar);document.documentElement.lang=ar?'ar':'en';this.textContent=ar?'EN':'عربي';nodes.forEach(([e,t])=>e.textContent=ar?T[t]:t);hp.textContent=ar?PA:P};})();
+</script><script>
+(function(){const c=document.getElementById('dc'),x=c.getContext('2d'),d=document.getElementById('dd'),y=d.getContext('2d'),B=document.getElementById('bars');
+for(let i=0;i<8;i++)B.appendChild(document.createElement('span'));
+document.querySelectorAll('.dash [data-k]').forEach(e=>{const t=+e.dataset.k,t0=performance.now();(function f(n){const p=Math.min(1,(n-t0)/1800);e.textContent=e.dataset.p+Math.round(t*p).toLocaleString()+e.dataset.s;if(p<1)requestAnimationFrame(f)})(t0)});
+const red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function bars(){B.querySelectorAll('span').forEach(s=>s.style.height=(25+Math.random()*75)+'%')}bars();if(!red)setInterval(bars,2600);
+function draw(t){const W=c.width,H=c.height;x.clearRect(0,0,W,H);x.strokeStyle='rgba(255,255,255,.07)';x.lineWidth=1;for(let i=1;i<5;i++){x.beginPath();x.moveTo(0,H*i/5);x.lineTo(W,H*i/5);x.stroke()}
+const n=24,prog=red?1:Math.min(1,(t%9000)/3500);const pt=i=>[i/(n-1)*W,H*.75-(i/(n-1))*H*.4-Math.sin(i*.7+t/1500)*H*.12-Math.sin(i*1.9)*H*.05];
+const m=Math.floor((n-1)*prog);x.beginPath();for(let i=0;i<=m;i++){const[a,b]=pt(i);i?x.lineTo(a,b):x.moveTo(a,b)}x.strokeStyle='#d4a24c';x.lineWidth=2.5;x.stroke();
+const[ea,eb]=pt(m);x.lineTo(ea,H);x.lineTo(0,H);const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(212,162,76,.3)');g.addColorStop(1,'rgba(212,162,76,0)');x.fillStyle=g;x.fill();
+x.beginPath();x.arc(ea,eb,5+Math.sin(t/200)*1.5,0,7);x.fillStyle='#f0cf8a';x.fill();
+const R=d.width/2;y.clearRect(0,0,90,90);const v=[.45,.3,.25],col=['#d4a24c','#3b82f6','#64748b'];let a0=-Math.PI/2+t/4000;v.forEach((q,i)=>{y.beginPath();y.arc(R,R,32,a0,a0+q*6.283-.06);y.strokeStyle=col[i];y.lineWidth=11;y.stroke();a0+=q*6.283});
+if(!red)requestAnimationFrame(draw);}
+requestAnimationFrame(draw);if(red)draw(0);})();
+</script><script>(function(){function add(e){if(e.querySelector('.mb'))return;const m=document.createElement('span');m.className='mb';m.innerHTML='<i></i><i></i><i></i><i></i>';m.style.animationDelay='0s';[...m.children].forEach(i=>i.style.animationDuration=(0.9+Math.random()*1)+'s');e.appendChild(m)}
+const sel='.htag,.chip,.tag,.mq span,.sch span,[class*=chip]';function run(){document.querySelectorAll(sel).forEach(e=>{if(!e.closest('.dash')&&!e.classList.contains('mb'))add(e)})}
+run();new MutationObserver(run).observe(document.body,{childList:true,subtree:true});})();</script></body></html>
